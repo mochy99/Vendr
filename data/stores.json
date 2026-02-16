@@ -1,0 +1,597 @@
+{"stores": [
+    {
+        "name": "hMart",
+        "id": 1,
+        "customers": [
+            {
+                "phone": 123,
+                "name": "Harry",
+                "email": "harry@ubc.ca"
+            },
+            {
+                "phone": 123456789,
+                "name": "Mochy",
+                "email": "mochy@ubc.ca"
+            }
+        ],
+        "transactions": [
+            {
+                "date": "2025-10-18",
+                "totalSales": 1999,
+                "id": 1,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2050-12-31"
+                    }],
+                    "cost": 1200,
+                    "price": 1999,
+                    "name": "iPhone 17",
+                    "id": 201,
+                    "category": "Electronics"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-10-18",
+                "totalSales": 999,
+                "id": 2,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2050-12-31"
+                    }],
+                    "cost": 1200,
+                    "price": 999.5,
+                    "name": "iPhone 17",
+                    "id": 201,
+                    "category": "Electronics"
+                }],
+                "customer": {
+                    "phone": 123,
+                    "name": "Harry",
+                    "email": "harry@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-10-18",
+                "totalSales": 50,
+                "id": 3,
+                "items": [{
+                    "batches": [{
+                        "quantity": 10,
+                        "expDate": "2025-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-13",
+                "totalSales": 1004,
+                "id": 4,
+                "items": [
+                    {
+                        "batches": [{
+                            "quantity": 1,
+                            "expDate": "2025-12-31"
+                        }],
+                        "cost": 1,
+                        "price": 5,
+                        "name": "KitKat",
+                        "id": 101,
+                        "category": "Snacks"
+                    },
+                    {
+                        "batches": [{
+                            "quantity": 1,
+                            "expDate": "2050-12-31"
+                        }],
+                        "cost": 1200,
+                        "price": 999.5,
+                        "name": "iPhone 17",
+                        "id": 201,
+                        "category": "Electronics"
+                    }
+                ],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-14",
+                "totalSales": 25,
+                "id": 5,
+                "items": [{
+                    "batches": [{
+                        "quantity": 5,
+                        "expDate": "2026-02-14"
+                    }],
+                    "cost": 2,
+                    "price": 5,
+                    "name": "Shin Ramen",
+                    "id": 102,
+                    "category": "Noodles"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-18",
+                "totalSales": 22,
+                "id": 6,
+                "items": [{
+                    "batches": [{
+                        "quantity": 5,
+                        "expDate": "2025-12-20"
+                    }],
+                    "cost": 1,
+                    "price": 4.5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-18",
+                "totalSales": 9,
+                "id": 7,
+                "items": [{
+                    "batches": [{
+                        "quantity": 2,
+                        "expDate": "2025-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 4.5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-20",
+                "totalSales": 15,
+                "id": 8,
+                "items": [{
+                    "batches": [{
+                        "quantity": 3,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 30,
+                "id": 9,
+                "items": [
+                    {
+                        "batches": [{
+                            "quantity": 1,
+                            "expDate": "2026-12-31"
+                        }],
+                        "cost": 1,
+                        "price": 5,
+                        "name": "KitKat Bar",
+                        "id": 101,
+                        "category": "Snacks"
+                    },
+                    {
+                        "batches": [{
+                            "quantity": 5,
+                            "expDate": "2025-12-31"
+                        }],
+                        "cost": 2,
+                        "price": 5,
+                        "name": "Shin Ramen",
+                        "id": 102,
+                        "category": "Noodles"
+                    }
+                ],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 50,
+                "id": 10,
+                "items": [
+                    {
+                        "batches": [{
+                            "quantity": 5,
+                            "expDate": "2026-12-31"
+                        }],
+                        "cost": 1,
+                        "price": 5,
+                        "name": "KitKat Bar",
+                        "id": 101,
+                        "category": "Snacks"
+                    },
+                    {
+                        "batches": [{
+                            "quantity": 5,
+                            "expDate": "2026-02-14"
+                        }],
+                        "cost": 2,
+                        "price": 5,
+                        "name": "Shin Ramen",
+                        "id": 102,
+                        "category": "Noodles"
+                    }
+                ],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 5,
+                "id": 11,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 5,
+                "id": 12,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 5,
+                "id": 13,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2025-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 5,
+                "id": 14,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 5,
+                "id": 15,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 5,
+                "id": 16,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 2,
+                "id": 17,
+                "items": [{
+                    "batches": [{
+                        "quantity": 1,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 2.5,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-26",
+                "totalSales": 8,
+                "id": 18,
+                "items": [{
+                    "batches": [{
+                        "quantity": 2,
+                        "expDate": "2026-12-31"
+                    }],
+                    "cost": 1,
+                    "price": 4,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            },
+            {
+                "date": "2025-11-27",
+                "totalSales": 20,
+                "id": 19,
+                "items": [{
+                    "batches": [
+                        {
+                            "quantity": 1,
+                            "expDate": "2025-12-31"
+                        },
+                        {
+                            "quantity": 4,
+                            "expDate": "2026-12-31"
+                        }
+                    ],
+                    "cost": 1,
+                    "price": 4,
+                    "name": "KitKat Bar",
+                    "id": 101,
+                    "category": "Snacks"
+                }],
+                "customer": {
+                    "phone": 123456789,
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca"
+                }
+            }
+        ],
+        "items": [
+            {
+                "batches": [
+                    {
+                        "quantity": 5,
+                        "expDate": "2015-10-31"
+                    },
+                    {
+                        "quantity": 10,
+                        "expDate": "2025-10-31"
+                    },
+                    {
+                        "quantity": 77,
+                        "expDate": "2026-12-31"
+                    },
+                    {
+                        "quantity": 5,
+                        "expDate": "2027-10-01"
+                    }
+                ],
+                "cost": 1,
+                "price": 5,
+                "name": "KitKat Bar",
+                "id": 101,
+                "category": "Snacks"
+            },
+            {
+                "batches": [
+                    {
+                        "quantity": 28,
+                        "expDate": "2026-02-14"
+                    },
+                    {
+                        "quantity": 5,
+                        "expDate": "2026-12-31"
+                    }
+                ],
+                "cost": 2,
+                "price": 5,
+                "name": "Shin Ramen",
+                "id": 102,
+                "category": "Noodles"
+            },
+            {
+                "batches": [
+                    {
+                        "quantity": 5,
+                        "expDate": "2025-12-31"
+                    },
+                    {
+                        "quantity": 20,
+                        "expDate": "2026-12-31"
+                    }
+                ],
+                "cost": 3,
+                "price": 0.8,
+                "name": "Lays Classic",
+                "id": 103,
+                "category": "Snacks"
+            },
+            {
+                "batches": [{
+                    "quantity": 47,
+                    "expDate": "2050-12-31"
+                }],
+                "cost": 1200,
+                "price": 1999,
+                "name": "iPhone 17",
+                "id": 201,
+                "category": "Electronics"
+            },
+            {
+                "batches": [{
+                    "quantity": 20,
+                    "expDate": "2050-12-31"
+                }],
+                "cost": 1700,
+                "price": 2499,
+                "name": "macBook M3",
+                "id": 202,
+                "category": "Electronics"
+            }
+        ],
+        "promotion": {
+            "criteria": {
+                "month": null,
+                "highest": null,
+                "id": 101,
+                "category": null,
+                "type": "id",
+                "lowest": null
+            },
+            "start": "2025-12-31",
+            "discount": 0.5,
+            "end": "2025-12-31"
+        }
+    },
+    {
+        "name": "mMart",
+        "id": 2,
+        "customers": [],
+        "transactions": [],
+        "items": [
+            {
+                "batches": [
+                    {
+                        "quantity": 20,
+                        "expDate": "2025-12-31"
+                    },
+                    {
+                        "quantity": 10,
+                        "expDate": "2026-12-31"
+                    }
+                ],
+                "cost": 1,
+                "price": 5,
+                "name": "KitKat Bar",
+                "id": 101,
+                "category": "Snacks"
+            },
+            {
+                "batches": [{
+                    "quantity": 12,
+                    "expDate": "2026-02-14"
+                }],
+                "cost": 2,
+                "price": 5,
+                "name": "Shin Ramen",
+                "id": 102,
+                "category": "Noodles"
+            }
+        ],
+        "promotion": null
+    }
+]}

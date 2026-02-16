@@ -1,0 +1,73 @@
+{
+    "stores" : [
+        {
+            "id": 123,
+            "name": "hMart",
+            "items": [
+                {
+                    "id": 123,
+                    "name": "candy",
+                    "category": "food",
+                    "batches" : [ 
+                        {
+                            "expDate": "2025-12-31",
+                            "quantity": 100
+                            }
+                        ],
+                    "cost": 100,
+                    "price": 150
+                }
+            ],
+            "customers" : [
+                {
+                    "name": "Mochy",
+                    "email": "mochy@ubc.ca",
+                    "phone": 123456789
+                }
+            ],
+            "transactions": [
+                {
+                    "id": 1,
+                    "date": "2025-10-15",
+                    "items": [
+                        {
+                            "id": 123,
+                            "name": "candy",
+                            "category": "food",
+                            "batches" : [ 
+                                {
+                                    "expDate": "2025-12-31",
+                                    "quantity": 10
+                                }
+                            ],
+                            "cost": 100,
+                            "price": 150
+                        }
+                    ],
+                    "customer" : 
+                        {
+                            "name": "Mochy",
+                            "email": "mochy@ubc.ca",
+                            "phone": 123456789
+                        }
+                    ,
+                    "totalSales": 1500
+
+                        }
+                    ],
+            "promotion" : {
+                "start": "2025-10-15",
+                "end": "2025-11-30",
+                "criteria": {
+                    "type": "category",
+                    "category": "test",
+                    "id": null,
+                    "month": null,
+                    "lowest": null,
+                    "highest": null
+                },
+                "discount": 0.5
+            }
+    }
+    ]
+}

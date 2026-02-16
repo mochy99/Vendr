@@ -1,0 +1,110 @@
+{"stores": [
+    {
+        "name": "hMart",
+        "id": 123,
+        "customers": [{
+            "phone": 123456789,
+            "name": "Mochy",
+            "email": "mochy@ubc.ca"
+        }],
+        "transactions": [{
+            "date": "2025-11-28",
+            "totalSales": 1500,
+            "id": 1,
+            "items": [{
+                "batches": [{
+                    "quantity": 10,
+                    "expDate": "2025-12-31"
+                }],
+                "cost": 100,
+                "price": 150,
+                "name": "candy",
+                "id": 123,
+                "category": "food"
+            }],
+            "customer": {
+                "phone": 123456789,
+                "name": "Mochy",
+                "email": "mochy@ubc.ca"
+            }
+        }],
+        "items": [{
+            "batches": [{
+                "quantity": 80,
+                "expDate": "2025-12-31"
+            }],
+            "cost": 100,
+            "price": 150,
+            "name": "candy",
+            "id": 123,
+            "category": "food"
+        }],
+        "promotion": {
+            "criteria": {
+                "month": null,
+                "highest": 2,
+                "id": null,
+                "category": null,
+                "type": "price",
+                "lowest": 1
+            },
+            "start": "2025-10-15",
+            "discount": 0.5,
+            "end": "2025-11-30"
+        }
+    },
+    {
+        "name": "hMart",
+        "id": 123,
+        "customers": [{
+            "phone": 123456789,
+            "name": "Mochy",
+            "email": "mochy@ubc.ca"
+        }],
+        "transactions": [{
+            "date": "2025-11-28",
+            "totalSales": 1500,
+            "id": 1,
+            "items": [{
+                "batches": [{
+                    "quantity": 10,
+                    "expDate": "2025-12-31"
+                }],
+                "cost": 100,
+                "price": 150,
+                "name": "candy",
+                "id": 123,
+                "category": "food"
+            }],
+            "customer": {
+                "phone": 123456789,
+                "name": "Mochy",
+                "email": "mochy@ubc.ca"
+            }
+        }],
+        "items": [{
+            "batches": [{
+                "quantity": 80,
+                "expDate": "2025-12-31"
+            }],
+            "cost": 100,
+            "price": 150,
+            "name": "candy",
+            "id": 123,
+            "category": "food"
+        }],
+        "promotion": {
+            "criteria": {
+                "month": null,
+                "highest": 2,
+                "id": null,
+                "category": null,
+                "type": "price",
+                "lowest": 1
+            },
+            "start": "2025-10-15",
+            "discount": 0.5,
+            "end": "2025-11-30"
+        }
+    }
+]}
